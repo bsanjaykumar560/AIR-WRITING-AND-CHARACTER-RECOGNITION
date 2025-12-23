@@ -1,0 +1,16 @@
+
+To train
+
+python train_cnn.py --data dataset --out models\airwrite_model.h5
+
+
+
+to recognize 
+
+python recognize.py --model models\airwrite_model.h5 --labels models\labels.npy
+
+
+database
+
+python scripts\recognize.py --model models\airwrite_model.h5 --labels models\labels.npy --save_db airwrite.db
+
